@@ -1,0 +1,21 @@
+1;Simple;25000.00;1;1;Chambre simple standard;1;Climatisation,TV
+2;Double;35000.00;0;2;Chambre double confortable;1;Climatisation,TV,Minibar
+3;Suite;60000.00;0;2;Suite de luxe avec vue;2;Clim,TV,Jacuzzi,Minibar
+4;Simple;25000.00;1;1;Chambre simple standard;1;Climatisation,TV
+5;Suite;60000.00;1;2;Suite premium;2;Clim,TV,Jacuzzi,Minibar
+6;Simple;25000.00;1;1;Chambre simple;1;Climatisation,TV
+7;Double;35000.00;0;2;Chambre double vue jardin;1;Clim,TV,Minibar
+8;Suite;60000.00;0;2;Grande suite;2;Clim,TV,Jacuzzi
+9;Simple;25000.00;1;1;Chambre simple;1;Climatisation,TV
+10;Double;35000.00;1;2;Chambre double;1;Clim,TV,Minibar
+11;Suite;60000.00;0;3;Suite panoramique;3;Clim,TV,Jacuzzi,Terrasse
+12;Triple;70000.00;1;3;Chambre triple familiale;2;Clim,TV,Minibar
+13;Familial;100000.00;0;2;Suite familiale;2;Clim,TV,Cuisine,Salon
+14;Triple;70000.00;0;2;Chambre triple;2;Clim,TV
+15;Familial;150000.00;0;3;Grande suite familiale;3;Clim,TV,Cuisine,Salon,Jacuzzi
+16;Suite;60000.00;1;3;Suite executive;3;Clim,TV,Minibar,Bureau
+17;Luxe;300000.00;0;4;Penthouse;4;Clim,TV,Jacuzzi,Terrasse,Butler
+18;Double;35000.00;1;2;Chambre double standard;2;Clim,TV
+19;Luxe;300000.00;0;4;Suite royale;4;Clim,TV,Jacuzzi,Terrasse,Butler
+20;Simple;25000.00;1;1;Chambre simple;1;Clim,TV
+21;Familial;150000.00;0;3;Suite familiale deluxe;3;Clim,TV,Cuisine,Salon

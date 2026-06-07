@@ -1,0 +1,19 @@
+# Compiled C files
+backend/src/*.o
+backend/src/*.obj
+backend/hotel
+backend/hotel.exe
+
+# Local backup and temporary files
+*.bak
+*.tmp
+backend/data/*.bak
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
